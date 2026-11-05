@@ -510,7 +510,7 @@ def build_category_pages(companies, guides):
   <div class="grid md:grid-cols-2 gap-6">{consider}</div>
 </section>
 
-<section class="max-w-6xl mx-auto px-6 py-10">
+<section id="leverantorer" class="max-w-6xl mx-auto px-6 py-10">
   <h2 class="text-3xl font-extrabold tracking-tight mb-2">Leverantörer inom {label.lower()}</h2>
   <p class="text-slate-500 mb-6">Betalda placeringar visas först och är märkta. Övriga i bokstavsordning.</p>
   <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">{cards}</div>

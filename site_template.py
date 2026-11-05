@@ -276,10 +276,10 @@ CATEGORY_PAGES = {
     },
     "access": {
         "slug": "passersystem",
-        "title": "Passersystem BRF – accesssystem, kostnad och nyckelfritt",
+        "title": "Passersystem och låssystem för BRF: jämför leverantörer, pris och funktioner",
         "h1": "Passersystem för BRF – accesssystem och digitala lås",
-        "date_modified": "2026-10-22",
-        "description": "Passersystem och accesssystem för BRF: vad som styr kostnaden, hur nyckelfritt fungerar och om mobil eller tagg passar. 7 leverantörer i Sverige.",
+        "date_modified": "2026-11-05",
+        "description": "Passersystem, låssystem och inpasseringssystem för BRF och flerbostadshus: vad som styr kostnaden per dörr, mekaniskt eller elektroniskt, och 7 leverantörer i Sverige.",
         "segment_titles": {"brf": "Passersystem för BRF"},
         "intro": "Ett passersystem, även kallat accesssystem, styr vem som kommer in "
                  "genom vilka dörrar och när, med taggar, kort eller mobil i stället för "
@@ -308,6 +308,42 @@ CATEGORY_PAGES = {
                 "Begär offert per dörr och be om den totala löpande kostnaden över hela "
                 "avtalstiden. Jämför minst tre leverantörer på samma underlag, så att "
                 "offerterna omfattar samma dörrar och samma tjänster.",
+            ]),
+            ("Låssystem för BRF och flerbostadshus – vad är skillnaden mot passersystem?", [
+                "Ett låssystem är helheten av lås, cylindrar och nycklar i en fastighet: "
+                "vilka nycklar som går till vilka dörrar. I ett flerbostadshus är det "
+                "traditionellt ett mekaniskt system med en huvudnyckelserie, där en nyckel "
+                "kan gå till entré, källare och soprum men inte till grannens förråd. Ett "
+                "passersystem, eller inpasseringssystem, är den elektroniska varianten: "
+                "dörrarna styrs av läsare och elslutbleck, och behörigheten ligger i ett "
+                "system i stället för i nyckelns form.",
+                "Skillnaden märks främst när något förändras:",
+                "<ul class=\"list-disc pl-6 space-y-1\">"
+                "<li><strong>Borttappad nyckel.</strong> I ett mekaniskt låssystem kan en "
+                "förlorad nyckel innebära att cylindrar måste bytas eller kodas om. I ett "
+                "passersystem spärras taggen och en ny läggs upp.</li>"
+                "<li><strong>Flytt.</strong> I ett passersystem tas den gamla ägarens "
+                "behörighet bort och den nya läggs upp utan att samla in nycklar. Med "
+                "mekaniska nycklar måste föreningen lita på att alla nycklar lämnats över.</li>"
+                "<li><strong>Behörigheter.</strong> Ett passersystem kan ge olika tillgång "
+                "per dörr och tid, till exempel tvättstugan bara under bokad tid. Ett "
+                "mekaniskt system styrs av hur nycklarna är kodade.</li>"
+                "<li><strong>Drift.</strong> Ett mekaniskt låssystem behöver ingen ström och "
+                "har ingen löpande licensavgift. Ett passersystem behöver ström, nätverk och "
+                "ofta en service- eller molnavgift.</li>"
+                "</ul>",
+                "Många föreningar kombinerar: elektroniskt passersystem på entréer och "
+                "gemensamma utrymmen, mekaniska lås på lägenhetsdörrarna som ofta är "
+                "medlemmens eget ansvar. Tillfället att byta brukar vara när nycklarna har "
+                "spridits för långt, när huvudnyckelserien eller patentet på nyckelprofilen "
+                "löper ut, eller när entrédörrarna ändå ska bytas.",
+                "Vad ett nytt låssystem kostar per lägenhet beror på antalet dörrar och "
+                "läsare, om befintliga dörrar och kablage kan behållas, och om systemet köps "
+                "eller hyrs. Vi anger inga schablonpriser. Begär offert per dörr från flera "
+                "leverantörer på samma underlag och jämför den löpande kostnaden över "
+                "avtalstiden. <a href=\"#leverantorer\" class=\"text-sky-600 hover:underline\">"
+                "Leverantörerna längre ned på sidan</a> säljer passer- och låssystem till "
+                "BRF:er och fastighetsägare.",
             ]),
             ("Nyckelfri BRF – hur fungerar det?", [
                 "I en nyckelfri förening ersätts de mekaniska nycklarna till "
@@ -369,6 +405,18 @@ CATEGORY_PAGES = {
              "Det beror på antalet dörrar, om befintliga dörrar och elektriska slutbleck "
              "kan behållas, och om systemet köps eller hyrs. Be om offert per dörr och "
              "jämför den löpande avgiften över hela avtalstiden."),
+            ("Vad kostar ett nytt låssystem för en BRF?",
+             "Det finns inget schablonpris. Kostnaden styrs av antalet dörrar och läsare, "
+             "om dörrar, slutbleck och kablage kan behållas, och om systemet köps eller "
+             "hyrs med en löpande avgift. Be flera leverantörer om offert per dörr på "
+             "samma underlag och jämför totalkostnaden över hela avtalstiden."),
+            ("Låssystem eller passersystem – vad ska en BRF välja?",
+             "Ett mekaniskt låssystem är enkelt och saknar löpande avgifter, men "
+             "borttappade nycklar och flyttar kan kräva omkodning eller nya cylindrar. Ett "
+             "elektroniskt passersystem gör det enkelt att spärra taggar och styra "
+             "behörigheter per dörr och tid, men kräver ström och oftast en serviceavgift. "
+             "Många BRF:er väljer passersystem på entréer och gemensamma utrymmen och "
+             "behåller mekaniska lås på lägenhetsdörrarna."),
             ("Vad är skillnaden på passersystem och accesssystem?",
              "Ingen praktisk skillnad: båda orden används om system som styr vem som "
              "får passera vilka dörrar. Passersystem är det vanligaste ordet i Sverige "
