@@ -276,12 +276,12 @@ CATEGORY_PAGES = {
     },
     "access": {
         "slug": "passersystem",
-        "title": "Passersystem och låssystem för BRF: jämför leverantörer, pris och funktioner",
-        "h1": "Passersystem för BRF – accesssystem och digitala lås",
-        "date_modified": "2026-11-05",
-        "description": "Passersystem, låssystem och inpasseringssystem för BRF och flerbostadshus: vad som styr kostnaden per dörr, mekaniskt eller elektroniskt, och 7 leverantörer i Sverige.",
+        "title": "Passersystem och passagesystem för BRF: jämför leverantörer, pris och funktioner",
+        "h1": "Passersystem och passagesystem för BRF – jämför leverantörer",
+        "date_modified": "2026-11-26",
+        "description": "Passersystem, passagesystem och låssystem för BRF och flerbostadshus: vad som styr kostnaden per dörr, mekaniskt eller elektroniskt, och 7 leverantörer i Sverige.",
         "segment_titles": {"brf": "Passersystem för BRF"},
-        "intro": "Ett passersystem, även kallat accesssystem, styr vem som kommer in "
+        "intro": "Ett passersystem, även kallat passagesystem eller accesssystem, styr vem som kommer in "
                  "genom vilka dörrar och när, med taggar, kort eller mobil i stället för "
                  "mekaniska nycklar. En BRF bör jämföra antal dörrar och läsare, om "
                  "befintliga elslutbleck och kablage kan behållas, och den totala "
