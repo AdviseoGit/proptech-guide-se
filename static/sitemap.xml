@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://proptechguiden.se/</loc>
-    <lastmod>2026-10-15</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://proptechguiden.se/directory</loc>
@@ -14,7 +14,7 @@
   </url>
   <url>
     <loc>https://proptechguiden.se/guider</loc>
-    <lastmod>2026-10-09</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://proptechguiden.se/for-leverantorer</loc>
@@ -22,7 +22,7 @@
   </url>
   <url>
     <loc>https://proptechguiden.se/kategorier</loc>
-    <lastmod>2026-10-11</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://proptechguiden.se/om-sajten</loc>
@@ -70,7 +70,7 @@
   </url>
   <url>
     <loc>https://proptechguiden.se/smarta-byggnader-guide</loc>
-    <lastmod>2026-11-12</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://proptechguiden.se/proptech-roi-guide</loc>
@@ -113,6 +113,10 @@
     <lastmod>2026-10-09</lastmod>
   </url>
   <url>
+    <loc>https://proptechguiden.se/hissovervakning</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://proptechguiden.se/kategori/energioptimering</loc>
     <lastmod>2026-11-05</lastmod>
   </url>
@@ -126,7 +130,7 @@
   </url>
   <url>
     <loc>https://proptechguiden.se/kategori/iot-sensorer</loc>
-    <lastmod>2026-11-05</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://proptechguiden.se/kategori/boendeapp</loc>

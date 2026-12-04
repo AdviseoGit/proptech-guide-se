@@ -199,5 +199,18 @@
     "gated": false,
     "sponsor": null,
     "sponsor_slot_open": true
+  },
+  {
+    "slug": "hissovervakning",
+    "title": "Hissövervakning för fastighetsägare",
+    "summary": "Vad hissövervakning är, vad som skiljer plattformarna åt och hur du väljer utifrån märke och serviceavtal.",
+    "segments": [
+      "fastighetsagare",
+      "forvaltare"
+    ],
+    "need": "iot",
+    "gated": false,
+    "sponsor": null,
+    "sponsor_slot_open": false
   }
 ]
