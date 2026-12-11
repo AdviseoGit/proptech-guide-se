@@ -147,31 +147,31 @@ async def partner_application(background: BackgroundTasks, payload: dict = Body(
 app.mount("/static", StaticFiles(directory="static"), name="static")
 
 # Explicit routes
-@app.get("/", response_class=HTMLResponse)
+@app.api_route("/", methods=["GET", "HEAD"], response_class=HTMLResponse)
 async def index():
     return FileResponse("static/index.html")
 
-@app.get("/kategorier", response_class=HTMLResponse)
+@app.api_route("/kategorier", methods=["GET", "HEAD"], response_class=HTMLResponse)
 async def kategorier():
     return FileResponse("static/kategorier.html")
 
-@app.get("/ai-i-fastigheter", response_class=HTMLResponse)
+@app.api_route("/ai-i-fastigheter", methods=["GET", "HEAD"], response_class=HTMLResponse)
 async def ai_i_fastigheter():
     return FileResponse("static/ai-i-fastigheter.html")
 
-@app.get("/om-sajten", response_class=HTMLResponse)
+@app.api_route("/om-sajten", methods=["GET", "HEAD"], response_class=HTMLResponse)
 async def om_sajten():
     return FileResponse("static/om-sajten.html")
 
-@app.get("/robots.txt")
+@app.api_route("/robots.txt", methods=["GET", "HEAD"])
 async def robots():
     return FileResponse("static/robots.txt")
 
-@app.get("/sitemap.xml")
+@app.api_route("/sitemap.xml", methods=["GET", "HEAD"])
 async def sitemap():
     return FileResponse("static/sitemap.xml", media_type="application/xml")
 
-@app.get("/favicon.ico")
+@app.api_route("/favicon.ico", methods=["GET", "HEAD"])
 async def favicon():
     return FileResponse("static/favicon.svg")
 
@@ -291,7 +291,7 @@ MOVED = {
 }
 
 
-@app.get("/{filename:path}", response_class=HTMLResponse)
+@app.api_route("/{filename:path}", methods=["GET", "HEAD"], response_class=HTMLResponse)
 async def serve_html(filename: str, request: Request):
     bare = filename[:-len(".html")] if filename.endswith(".html") else filename
     if bare in MOVED:

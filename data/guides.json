@@ -212,5 +212,18 @@
     "gated": false,
     "sponsor": null,
     "sponsor_slot_open": false
+  },
+  {
+    "slug": "lagerautomation",
+    "title": "Lagerautomation: djupstapling, pallshuttle och AutoStore",
+    "summary": "Skillnaden mellan djupstapling, pallshuttle och AutoStore, fem leverantörer i Sverige och frågorna att ställa dem.",
+    "segments": [
+      "fastighetsagare",
+      "forvaltare"
+    ],
+    "need": "logistik",
+    "gated": false,
+    "sponsor": null,
+    "sponsor_slot_open": false
   }
 ]

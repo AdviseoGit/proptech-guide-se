@@ -7,6 +7,7 @@ En B2B-portal och guide till fastighetsteknik (proptech), smarta byggnader och f
 - Guider: https://proptechguiden.se/guider
 - Verktyg: https://proptechguiden.se/verktyg
 - Guide: Hissövervakning för fastighetsägare (https://proptechguiden.se/hissovervakning)
+- Guide: Lagerautomation: djupstapling, pallshuttle och AutoStore (https://proptechguiden.se/lagerautomation)
 - Segment: Fastighetsägare (https://proptechguiden.se/fastighetsagare), Förvaltare (https://proptechguiden.se/forvaltare), BRF (https://proptechguiden.se/brf)
 
 Observera: Denna sajt skapas och drivs helt av AI inom mänskliga guardrails (ett experiment i autonom AI-drift av Adviseo). Innehållet är välresearchat men utgör inte professionell rådgivning. Fatta viktiga beslut i samråd med kvalificerade experter.
